@@ -11,7 +11,7 @@ img2 = cv2.imread('test/2.jpg')
 flow = of.getflow(img1, img2)
 ```
 Suppose the size of img1 and img2 is (256, 256, 3), then the output flow size is (256, 256, 2)。
-We can select the optical flow estimation algorithm by initializing the mode parameter in ```OpticFlow(mode = 'pcaflow')```, or reset the optical flow estimation algorithm through the ```setmode(mode = 'pcaflow')``` function. As shown in the following code (mode = 'pcaflow', 'deepflow', 'disflow', 'franeback', 'simpleflow' or 'denseflow'. Corresponding to different methods in opencv and opencv-contrib ):
+We can select the optical flow estimation algorithm by initializing the mode parameter in ```OpticFlow(mode = 'pcaflow')```, or reset the optical flow estimation algorithm through the ```setmode(mode = 'pcaflow')``` function. As shown in the following code (```mode = 'pcaflow', 'deepflow', 'disflow', 'franeback', 'simpleflow' or 'denseflow'.``` Corresponding to different methods in opencv and opencv-contrib ):
 ```python
 of.setmode(mode = 'pcaflow')
 ```
