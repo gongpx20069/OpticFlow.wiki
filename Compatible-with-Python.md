@@ -1,1 +1,1 @@
-In the quick start section, all of our data structures are based on numpy. In this chapter, we mainly make the data structure compatible with Python and develop more functions.
+In the quick start section, all of our data structures are based on numpy. In this chapter, we mainly make the data structure compatible with Pytorch and develop more functions.
